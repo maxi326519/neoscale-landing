@@ -1,0 +1,13 @@
+# PACKAGE
+node_modules
+package-lock.json
+
+# BUILDS
+/dist
+/lib
+/build
+
+# LOGS
+*.log
+
+notas
